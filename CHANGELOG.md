@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.6.0 (2026-12-09)
+
+- Create sandboxes from a local Git branch or commit in the CLI, Desktop and TUI.
+  Sandboxes share unchanged files and export their changes as Git patches.
+- Run Terraform `init`, `validate` and `plan` from the CLI, Desktop and TUI. A
+  shared local AWS provider mirror reuses verified downloads and reports disk usage.
+- On Windows and Linux, the Podbag engine goes to sleep when idle and wakes on
+  the next command. Running workloads keep the engine awake.
+- Fix missing icons and broken borders in the TUI on Windows Console Host.
+- Linux CLI downloads for x86-64 and ARM64 use distinct filenames.
+  - glibc: `podbag-x86_64-linux-glibc`, `podbag-aarch64-linux-glibc`
+  - Static musl: `podbag-x86_64-linux-musl`, `podbag-aarch64-linux-musl`
+  - Verify both variants with `SHA256SUMS`.
+
 ## v0.5.2 (2026-12-07)
 
 - Install Podbag on NixOS x86-64 and ARM64 using the repository flake. The NixOS
